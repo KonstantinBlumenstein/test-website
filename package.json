@@ -1,0 +1,8 @@
+{
+  "name": "csgo-lounge-clone",
+  "version": "1.0.0",
+  "description": "CS:GO Lounge Clone - Static Website",
+  "scripts": {
+    "start": "npx http-server -p 3000"
+  }
+}

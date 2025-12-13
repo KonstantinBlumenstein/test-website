@@ -1,0 +1,9 @@
+{
+  "projectId": "4c0d8bb6-6930-4b89-80af-9dd68a5c3306",
+  "createdAt": 1765551126972,
+  "startupCommands": [
+    "npm start"
+  ],
+  "vercelProjectId": "prj_UeXUO5nBuA5xdnu9M8guLAEWLf2q",
+  "deployedWithUserToken": false
+}

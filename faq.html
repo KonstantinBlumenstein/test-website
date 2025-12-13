@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Technical Support | BETMANE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html" class="active">BETMANE</a>
+            </div>
+            <div class="header-right">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                </div>
+                <a href="#" class="login-btn">
+                    <i class="fab fa-steam"></i>
+                    <span>Sign in with STEAM</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="faq-container">
+        <h1 class="faq-title">Technical support</h1>
+        
+        <div class="support-layout">
+            <!-- Left Panel - Tickets List -->
+            <div class="tickets-panel">
+                <button class="create-ticket-btn" id="createTicketBtn">
+                    <i class="fas fa-plus-circle"></i>
+                    CREATE A NEW TICKET
+                </button>
+                <p class="no-tickets" id="noTicketsMsg">You have no tickets yet</p>
+                <div class="tickets-list" id="ticketsList"></div>
+            </div>
+
+            <!-- Right Panel - Create Ticket Form -->
+            <div class="ticket-form-panel" id="ticketFormPanel">
+                <h2 class="form-title">Create a new ticket</h2>
+                
+                <div class="form-group">
+                    <label class="form-label">1. Choose the reason:</label>
+                    <div class="select-wrapper">
+                        <select id="ticketReason" class="reason-select">
+                            <option value="">Choose the reason</option>
+                            <option value="technical">Technical issue</option>
+                            <option value="payment">Payment problem</option>
+                            <option value="account">Account issue</option>
+                            <option value="betting">Betting question</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">2. Please describe the issue in detail (without a detailed description, tickets will simply be closed):</label>
+                    <div class="textarea-wrapper">
+                        <textarea id="ticketMessage" class="message-textarea" placeholder="Enter your message"></textarea>
+                        <div class="textarea-actions">
+                            <button class="attach-btn" title="Attach file">
+                                <i class="fas fa-paperclip"></i>
+                            </button>
+                            <button class="attach-btn" title="Attach image">
+                                <i class="fas fa-image"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="send-btn" id="sendTicketBtn">
+                    <i class="fas fa-paper-plane"></i>
+                    SEND
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="user-agreement.html">User Agreement</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+            <div class="footer-info">
+                <p>© 2025 BETMANE</p>
+                <p>Gradient B.V., Emrikweg 18, 2031 BT, Haarlem, Netherlands</p>
+                <p>Email: <a href="mailto:support@betmane.com">support@betmane.com</a> | <a href="mailto:dmca@betmane.com">dmca@betmane.com</a></p>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-discord"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/faq.js"></script>
+</body>
+</html>

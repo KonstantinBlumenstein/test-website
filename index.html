@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS:GO Lounge - Bet on CS:GO Matches</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="#" class="active">BETMANE</a>
+            </div>
+            <div class="header-right">
+                <div class="auth-buttons">
+                    <button class="auth-btn login-btn-trigger">Log In</button>
+                    <button class="auth-btn signup-btn-trigger">Sign Up</button>
+                </div>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="tabs">
+        <div class="tabs-container">
+            <a href="#" class="tab active">Upcoming</a>
+            <a href="#" class="tab">Ended</a>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <!-- Main Content -->
+        <main class="content">
+            <!-- Match List - Upcoming -->
+            <div class="match-list" id="upcoming-matches">
+                <!-- Match Item -->
+                <div class="match">
+                    <div class="match-header">
+                        <div class="match-tournament">
+                            <span>EPL Season 3</span>
+                            <span class="match-live">LIVE</span>
+                        </div>
+                        <div class="match-time">BO3 • 2023-12-07 15:30</div>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team team1">
+                            <div class="team-name">EYEBALLERS</div>
+                            <button class="team-bet-btn">52¢</button>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="team team2">
+                            <div class="team-name">SANGAL</div>
+                            <button class="team-bet-btn">49¢</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="match">
+                    <div class="match-header">
+                        <div class="match-tournament">
+                            <span>Galaxy Battle Phase 4</span>
+                        </div>
+                        <div class="match-time">BO3 • 2023-12-07 16:45</div>
+                    </div>
+                    <div class="match-teams">
+                        <div class="team team1">
+                            <div class="team-name">TEAM SPIRIT</div>
+                            <button class="team-bet-btn">50¢</button>
+                        </div>
+                        <div class="vs">VS</div>
+                        <div class="team team2">
+                            <div class="team-name">OG</div>
+                            <button class="team-bet-btn">50¢</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Match List - Ended -->
+            <div class="match-list" id="ended-matches" style="display: none;">
+                <!-- Empty for now -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="user-agreement.html">User Agreement</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+            <div class="footer-info">
+                <p>© 2025 BETMANE</p>
+                <p>Gradient B.V., Emrikweg 18, 2031 BT, Haarlem, Netherlands</p>
+                <p>Email: <a href="mailto:support@betmane.com">support@betmane.com</a> | <a href="mailto:dmca@betmane.com">dmca@betmane.com</a></p>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-discord"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" data-modal="loginModal">&times;</span>
+            <h2>Log In</h2>
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" name="password" required>
+                </div>
+                <button type="submit" class="form-submit-btn">Log In</button>
+                <p class="form-switch">Don't have an account? <a href="#" class="switch-to-signup">Sign Up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" data-modal="signupModal">&times;</span>
+            <h2>Sign Up</h2>
+            <form id="signupForm" class="auth-form">
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" name="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPasswordConfirm">Confirm Password</label>
+                    <input type="password" id="signupPasswordConfirm" name="passwordConfirm" required>
+                </div>
+                <button type="submit" class="form-submit-btn">Sign Up</button>
+                <p class="form-switch">Already have an account? <a href="#" class="switch-to-login">Log In</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
